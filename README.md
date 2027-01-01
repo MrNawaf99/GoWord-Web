@@ -9,7 +9,7 @@
 [![Deepgram](https://img.shields.io/badge/STT-Deepgram_Nova--2-13EF93?style=for-the-badge)](https://deepgram.com/)
 [![Playwright](https://img.shields.io/badge/E2E-Playwright-45ba4b?style=for-the-badge&logo=playwright)](https://playwright.dev/)
 
-An enterprise-ready, full-stack educational web platform and Progressive Web Application (PWA) engineered for language academies. **GoWord Academy** provides a unified environment for interactive English grammar learning, multi-modal quiz generation, acoustic speech assessment, real-time AI conversational tutoring, and comprehensive teacher grading.
+A full-stack educational web platform and Progressive Web Application (PWA) engineered for language academies. **GoWord Academy** provides a unified environment for interactive English grammar learning, multi-modal quiz generation, acoustic speech assessment, real-time AI conversational tutoring, and comprehensive teacher grading.
 
 ---
 
@@ -116,8 +116,8 @@ To safeguard institutional integrity and prevent unauthorized public access, **G
 ### 1. Installation
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/goword-academy.git
-cd goword-academy
+git clone https://github.com/MrNawaf99/GoWord-Web.git
+cd GoWord-Web
 
 # Install dependencies
 npm install
